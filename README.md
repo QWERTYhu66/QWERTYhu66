@@ -21,13 +21,6 @@
 
 ---
 
-# INTERACTIVE TERMINAL
-
-```
-Type a command:
-> help
-```
-
 ### COMMANDS
 
 * `help` → list commands
